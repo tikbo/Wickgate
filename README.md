@@ -8,13 +8,13 @@ Wickgate (called Deepgate until version 3.3) is a game about keeping the gate be
 
 ## Play in your browser (iPhone, iPad, Android, any computer)
 
-**[tikbo.github.io/Deepgate](https://tikbo.github.io/Deepgate/)**
+**[tikbo.github.io/Wickgate](https://tikbo.github.io/Wickgate/)**
 
 On an iPhone or iPad: open the link in Safari, tap the Share button, then **Add to Home Screen**. Wickgate then opens from your home screen like an app, full screen, and also works offline. Your saves stay on your device.
 
 ## Downloads
 
-The games are on the [Releases page](https://github.com/tikbo/Deepgate/releases/latest). For your computer:
+The games are on the [Releases page](https://github.com/tikbo/Wickgate/releases/latest). For your computer:
 
 - **Windows**: `Wickgate-Windows.zip` (unzip it and run `Deepgate-Setup.exe`; after installing, the downloaded files are removed by themselves)
 - **Mac** (Apple silicon and Intel): `Wickgate-Mac.zip`

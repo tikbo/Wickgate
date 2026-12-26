@@ -14,9 +14,566 @@
       ]
     },
     "android": {
-      "version": "3.4.3",
+      "version": "3.4.4",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.4.4",
+          "notes": [
+            "On a phone: slide through every page with your finger",
+            "In Settings: a slider for the size of all text and buttons",
+            "At the gate: three mixed-up bags, and old passes with a story, true or not",
+            "Puzzle round: five puzzles of the gate in a row, easy or hard",
+            "On the cave lake: moving light in the water, and letters in bottles",
+            "Dark street: when the lamps in town are out, you can light them again",
+            "After your shift: a note says what waits for you in town tonight",
+            "Achievements: a bar shows how far you are"
+          ],
+          "notes2": [
+            {
+              "b": "On a phone:",
+              "t": "slide through every page with your finger"
+            },
+            {
+              "b": "In Settings:",
+              "t": "a slider for the size of all text and buttons"
+            },
+            {
+              "b": "At the gate:",
+              "t": "three mixed-up bags, and old passes with a story, true or not"
+            },
+            {
+              "b": "Puzzle round:",
+              "t": "five puzzles of the gate in a row, easy or hard"
+            },
+            {
+              "b": "On the cave lake:",
+              "t": "moving light in the water, and letters in bottles"
+            },
+            {
+              "b": "Dark street:",
+              "t": "when the lamps in town are out, you can light them again"
+            },
+            {
+              "b": "After your shift:",
+              "t": "a note says what waits for you in town tonight"
+            },
+            {
+              "b": "Achievements:",
+              "t": "a bar shows how far you are"
+            }
+          ],
+          "notes2_zh": [
+            {
+              "b": "在手机上：",
+              "t": "每一页都可以用手指滑动"
+            },
+            {
+              "b": "设置里：",
+              "t": "用滑块调整所有文字和按钮的大小"
+            },
+            {
+              "b": "在门口：",
+              "t": "三个弄混的包，还有带着故事的旧通行证，真假难说"
+            },
+            {
+              "b": "谜题挑战：",
+              "t": "连续五道门口的谜题，简单或困难"
+            },
+            {
+              "b": "在洞中湖上：",
+              "t": "水中流动的光，还有瓶子里的信"
+            },
+            {
+              "b": "黑暗的街道：",
+              "t": "镇上的街灯灭了，你可以把它们重新点亮"
+            },
+            {
+              "b": "当班结束后：",
+              "t": "一张字条告诉你今晚镇上有什么在等你"
+            },
+            {
+              "b": "成就：",
+              "t": "进度条显示你完成了多少"
+            }
+          ],
+          "notes2_hi": [
+            {
+              "b": "फ़ोन पर:",
+              "t": "हर पन्ने को उँगली से सरकाइए"
+            },
+            {
+              "b": "सेटिंग्स में:",
+              "t": "सारे टेक्स्ट और बटन के आकार के लिए एक स्लाइडर"
+            },
+            {
+              "b": "दरवाज़े पर:",
+              "t": "आपस में मिल गए तीन थैले, और कहानी वाले पुराने पास, सच्ची हो या नहीं"
+            },
+            {
+              "b": "पहेली दौर:",
+              "t": "दरवाज़े की पाँच पहेलियाँ एक के बाद एक, आसान या मुश्किल"
+            },
+            {
+              "b": "गुफा की झील पर:",
+              "t": "पानी में चलती रोशनी, और बोतलों में चिट्ठियाँ"
+            },
+            {
+              "b": "अँधेरी गली:",
+              "t": "जब शहर के दीये बुझे हों, आप उन्हें फिर से जला सकते हैं"
+            },
+            {
+              "b": "पाली के बाद:",
+              "t": "एक पर्ची बताती है कि आज रात शहर में आपके लिए क्या है"
+            },
+            {
+              "b": "उपलब्धियाँ:",
+              "t": "एक पट्टी दिखाती है कि आप कहाँ तक पहुँचे"
+            }
+          ],
+          "notes2_es": [
+            {
+              "b": "En el móvil:",
+              "t": "desliza cualquier página con el dedo"
+            },
+            {
+              "b": "En Ajustes:",
+              "t": "un control para el tamaño del texto y los botones"
+            },
+            {
+              "b": "En la puerta:",
+              "t": "tres bolsas mezcladas, y pases viejos con una historia, cierta o no"
+            },
+            {
+              "b": "Ronda de acertijos:",
+              "t": "cinco acertijos de la puerta seguidos, fáciles o difíciles"
+            },
+            {
+              "b": "En el lago de la cueva:",
+              "t": "luz que se mueve en el agua, y cartas en botellas"
+            },
+            {
+              "b": "Calle a oscuras:",
+              "t": "cuando las farolas del pueblo están apagadas, puedes volver a encenderlas"
+            },
+            {
+              "b": "Después del turno:",
+              "t": "una nota dice qué te espera esta noche en el pueblo"
+            },
+            {
+              "b": "Logros:",
+              "t": "una barra muestra cuánto llevas"
+            }
+          ],
+          "notes2_fr": [
+            {
+              "b": "Sur un téléphone :",
+              "t": "faites glisser chaque page avec le doigt"
+            },
+            {
+              "b": "Dans les paramètres :",
+              "t": "un curseur pour la taille du texte et des boutons"
+            },
+            {
+              "b": "À la porte :",
+              "t": "trois sacs mélangés, et de vieux laissez-passer avec une histoire, vraie ou non"
+            },
+            {
+              "b": "Tournée d'énigmes :",
+              "t": "cinq énigmes de la porte à la suite, faciles ou difficiles"
+            },
+            {
+              "b": "Sur le lac souterrain :",
+              "t": "une lumière qui bouge dans l'eau, et des lettres dans des bouteilles"
+            },
+            {
+              "b": "Rue sombre :",
+              "t": "quand les réverbères de la ville sont éteints, vous pouvez les rallumer"
+            },
+            {
+              "b": "Après le service :",
+              "t": "un mot dit ce qui vous attend en ville ce soir"
+            },
+            {
+              "b": "Succès :",
+              "t": "une barre montre où vous en êtes"
+            }
+          ],
+          "notes2_ar": [
+            {
+              "b": "على الهاتف:",
+              "t": "مرّر أي صفحة بإصبعك"
+            },
+            {
+              "b": "في الإعدادات:",
+              "t": "شريط لتغيير حجم كل النصوص والأزرار"
+            },
+            {
+              "b": "عند البوابة:",
+              "t": "ثلاث حقائب اختلطت، وتصاريح قديمة مع حكاية، صادقة أو لا"
+            },
+            {
+              "b": "جولة الألغاز:",
+              "t": "خمسة ألغاز من البوابة على التوالي، سهلة أو صعبة"
+            },
+            {
+              "b": "في بحيرة الكهف:",
+              "t": "ضوء يتحرك في الماء، ورسائل في زجاجات"
+            },
+            {
+              "b": "شارع مظلم:",
+              "t": "إذا انطفأت مصابيح البلدة يمكنك أن تضيئها من جديد"
+            },
+            {
+              "b": "بعد المناوبة:",
+              "t": "ورقة تخبرك بما ينتظرك في البلدة الليلة"
+            },
+            {
+              "b": "الإنجازات:",
+              "t": "شريط يوضح إلى أين وصلت"
+            }
+          ],
+          "notes2_bn": [
+            {
+              "b": "ফোনে:",
+              "t": "প্রতিটি পাতা আঙুল দিয়ে সরান"
+            },
+            {
+              "b": "সেটিংসে:",
+              "t": "সব লেখা ও বোতামের আকারের জন্য একটা স্লাইডার"
+            },
+            {
+              "b": "ফটকে:",
+              "t": "গুলিয়ে যাওয়া তিনটি ব্যাগ, আর গল্পসহ পুরোনো পাস, সত্যি হোক বা না হোক"
+            },
+            {
+              "b": "ধাঁধার আসর:",
+              "t": "ফটকের পাঁচটি ধাঁধা পরপর, সহজ বা কঠিন"
+            },
+            {
+              "b": "গুহার হ্রদে:",
+              "t": "জলে নড়তে থাকা আলো, আর বোতলে চিঠি"
+            },
+            {
+              "b": "অন্ধকার রাস্তা:",
+              "t": "শহরের বাতি নিভে গেলে আপনি আবার জ্বালাতে পারেন"
+            },
+            {
+              "b": "পালার পরে:",
+              "t": "একটা চিরকুট বলে দেয় আজ রাতে শহরে আপনার জন্য কী আছে"
+            },
+            {
+              "b": "অর্জন:",
+              "t": "একটা দাগ দেখায় আপনি কতদূর এগিয়েছেন"
+            }
+          ],
+          "notes2_pt": [
+            {
+              "b": "No celular:",
+              "t": "deslize qualquer página com o dedo"
+            },
+            {
+              "b": "Em Configurações:",
+              "t": "um controle para o tamanho do texto e dos botões"
+            },
+            {
+              "b": "No portão:",
+              "t": "três bolsas trocadas, e passes antigos com uma história, verdadeira ou não"
+            },
+            {
+              "b": "Rodada de enigmas:",
+              "t": "cinco enigmas do portão seguidos, fáceis ou difíceis"
+            },
+            {
+              "b": "No lago da caverna:",
+              "t": "luz que se move na água, e cartas em garrafas"
+            },
+            {
+              "b": "Rua escura:",
+              "t": "quando os lampiões da cidade estão apagados, você pode acendê-los de novo"
+            },
+            {
+              "b": "Depois do turno:",
+              "t": "um bilhete diz o que espera por você na cidade hoje à noite"
+            },
+            {
+              "b": "Conquistas:",
+              "t": "uma barra mostra o quanto você já fez"
+            }
+          ],
+          "notes2_ru": [
+            {
+              "b": "На телефоне:",
+              "t": "любую страницу можно листать пальцем"
+            },
+            {
+              "b": "В настройках:",
+              "t": "ползунок для размера текста и кнопок"
+            },
+            {
+              "b": "У ворот:",
+              "t": "три перепутанные сумки и старые пропуска с историей, правдивой или нет"
+            },
+            {
+              "b": "Раунд загадок:",
+              "t": "пять загадок у ворот подряд, лёгкие или трудные"
+            },
+            {
+              "b": "На пещерном озере:",
+              "t": "движущийся свет в воде и письма в бутылках"
+            },
+            {
+              "b": "Тёмная улица:",
+              "t": "если фонари в городе погасли, вы можете снова их зажечь"
+            },
+            {
+              "b": "После смены:",
+              "t": "записка подскажет, что ждёт вас вечером в городе"
+            },
+            {
+              "b": "Достижения:",
+              "t": "полоска показывает, сколько уже сделано"
+            }
+          ],
+          "notes2_ur": [
+            {
+              "b": "فون پر:",
+              "t": "ہر صفحہ انگلی سے سرکائیں"
+            },
+            {
+              "b": "ترتیبات میں:",
+              "t": "تمام متن اور بٹنوں کے سائز کے لیے ایک سلائیڈر"
+            },
+            {
+              "b": "پھاٹک پر:",
+              "t": "آپس میں مل جانے والے تین تھیلے، اور کہانی والے پرانے پاس، سچی ہو یا نہیں"
+            },
+            {
+              "b": "پہیلیوں کا دور:",
+              "t": "پھاٹک کی پانچ پہیلیاں ایک کے بعد ایک، آسان یا مشکل"
+            },
+            {
+              "b": "غار کی جھیل پر:",
+              "t": "پانی میں ہلتی روشنی، اور بوتلوں میں خط"
+            },
+            {
+              "b": "اندھیری گلی:",
+              "t": "جب شہر کے چراغ بجھے ہوں تو آپ انہیں پھر سے جلا سکتے ہیں"
+            },
+            {
+              "b": "شفٹ کے بعد:",
+              "t": "ایک پرچی بتاتی ہے کہ آج رات شہر میں آپ کے لیے کیا ہے"
+            },
+            {
+              "b": "کامیابیاں:",
+              "t": "ایک پٹی دکھاتی ہے کہ آپ کہاں تک پہنچے"
+            }
+          ],
+          "notes2_id": [
+            {
+              "b": "Di ponsel:",
+              "t": "geser setiap halaman dengan jarimu"
+            },
+            {
+              "b": "Di Pengaturan:",
+              "t": "penggeser untuk ukuran semua teks dan tombol"
+            },
+            {
+              "b": "Di gerbang:",
+              "t": "tiga tas yang tertukar, dan pas lama dengan sebuah cerita, benar atau tidak"
+            },
+            {
+              "b": "Babak teka-teki:",
+              "t": "lima teka-teki gerbang berturut-turut, mudah atau sulit"
+            },
+            {
+              "b": "Di danau gua:",
+              "t": "cahaya yang bergerak di air, dan surat dalam botol"
+            },
+            {
+              "b": "Jalan gelap:",
+              "t": "kalau lampu di kota padam, kamu bisa menyalakannya lagi"
+            },
+            {
+              "b": "Setelah giliran jaga:",
+              "t": "secarik catatan memberi tahu apa yang menunggumu di kota malam ini"
+            },
+            {
+              "b": "Pencapaian:",
+              "t": "sebuah bilah menunjukkan sudah sejauh mana kamu"
+            }
+          ],
+          "notes2_de": [
+            {
+              "b": "Auf dem Handy:",
+              "t": "wische mit dem Finger durch jede Seite"
+            },
+            {
+              "b": "In den Einstellungen:",
+              "t": "ein Regler für die Größe von Text und Tasten"
+            },
+            {
+              "b": "Am Tor:",
+              "t": "drei vertauschte Taschen, und alte Pässe mit einer Geschichte, wahr oder nicht"
+            },
+            {
+              "b": "Rätselrunde:",
+              "t": "fünf Rätsel vom Tor hintereinander, leicht oder schwer"
+            },
+            {
+              "b": "Auf dem Höhlensee:",
+              "t": "bewegtes Licht im Wasser und Briefe in Flaschen"
+            },
+            {
+              "b": "Dunkle Straße:",
+              "t": "wenn die Laternen in der Stadt aus sind, kannst du sie wieder anzünden"
+            },
+            {
+              "b": "Nach der Schicht:",
+              "t": "ein Zettel sagt, was heute Abend in der Stadt auf dich wartet"
+            },
+            {
+              "b": "Erfolge:",
+              "t": "ein Balken zeigt, wie weit du bist"
+            }
+          ],
+          "notes2_ja": [
+            {
+              "b": "スマホで：",
+              "t": "どのページも指でスクロールできます"
+            },
+            {
+              "b": "設定で：",
+              "t": "すべての文字とボタンの大きさをスライダーで変えられます"
+            },
+            {
+              "b": "門では：",
+              "t": "入れかわった三つのかばん、そして本当か嘘かわからない話つきの古い通行証"
+            },
+            {
+              "b": "なぞときラウンド：",
+              "t": "門のなぞを五つ続けて。やさしいか、むずかしいか"
+            },
+            {
+              "b": "洞窟の湖で：",
+              "t": "水の中でゆれる光と、瓶に入った手紙"
+            },
+            {
+              "b": "暗い通り：",
+              "t": "町の街灯が消えていたら、また灯すことができます"
+            },
+            {
+              "b": "勤務のあとに：",
+              "t": "今夜、町で何が待っているかをメモが教えてくれます"
+            },
+            {
+              "b": "実績：",
+              "t": "どこまで進んだかがバーでわかります"
+            }
+          ],
+          "notes2_nl": [
+            {
+              "b": "Op een telefoon:",
+              "t": "schuif met je vinger door elke pagina"
+            },
+            {
+              "b": "Bij Instellingen:",
+              "t": "een schuif voor de grootte van alle tekst en knoppen"
+            },
+            {
+              "b": "Aan de poort:",
+              "t": "drie verwisselde tassen, en oude passen met een verhaal, waar of niet"
+            },
+            {
+              "b": "Puzzelronde:",
+              "t": "vijf puzzels van de poort achter elkaar, makkelijk of moeilijk"
+            },
+            {
+              "b": "Op het grotmeer:",
+              "t": "bewegend licht in het water, en brieven in flessen"
+            },
+            {
+              "b": "Donkere straat:",
+              "t": "als de lantaarns in de stad uit zijn, kun je ze weer aansteken"
+            },
+            {
+              "b": "Na je dienst:",
+              "t": "een briefje zegt wat er vanavond in de stad op je wacht"
+            },
+            {
+              "b": "Prestaties:",
+              "t": "een balk laat zien hoe ver je bent"
+            }
+          ],
+          "notes2_tr": [
+            {
+              "b": "Telefonda:",
+              "t": "her sayfayı parmağınla kaydır"
+            },
+            {
+              "b": "Ayarlarda:",
+              "t": "tüm yazıların ve düğmelerin boyutu için bir sürgü"
+            },
+            {
+              "b": "Kapıda:",
+              "t": "karışmış üç çanta ve doğru ya da uydurma bir hikâyeyle gelen eski geçiş belgeleri"
+            },
+            {
+              "b": "Bulmaca turu:",
+              "t": "art arda beş kapı bulmacası, kolay ya da zor"
+            },
+            {
+              "b": "Mağara gölünde:",
+              "t": "suda kıpırdayan ışık ve şişelerde mektuplar"
+            },
+            {
+              "b": "Karanlık sokak:",
+              "t": "kasabanın lambaları sönünce onları yeniden yakabilirsin"
+            },
+            {
+              "b": "Vardiyadan sonra:",
+              "t": "bir not, bu akşam kasabada seni neyin beklediğini söyler"
+            },
+            {
+              "b": "Başarımlar:",
+              "t": "bir çubuk ne kadar ilerlediğini gösterir"
+            }
+          ],
+          "notes2_az": [
+            {
+              "b": "Telefonda:",
+              "t": "hər səhifəni barmağınızla sürüşdürün"
+            },
+            {
+              "b": "Ayarlarda:",
+              "t": "bütün yazı və düymələrin ölçüsü üçün sürgü"
+            },
+            {
+              "b": "Darvazada:",
+              "t": "üç qarışmış çanta və doğru ya da uydurma hekayəli köhnə icazələr"
+            },
+            {
+              "b": "Tapmaca turu:",
+              "t": "ard-arda beş darvaza tapmacası, asan və ya çətin"
+            },
+            {
+              "b": "Mağara gölündə:",
+              "t": "suda tərpənən işıq və şüşələrdə məktublar"
+            },
+            {
+              "b": "Qaranlıq küçə:",
+              "t": "şəhərin lampaları sönəndə onları yenidən yandıra bilərsiniz"
+            },
+            {
+              "b": "Növbədən sonra:",
+              "t": "bir qeyd bu axşam şəhərdə sizi nəyin gözlədiyini deyir"
+            },
+            {
+              "b": "Nailiyyətlər:",
+              "t": "bir zolaq nə qədər irəlilədiyinizi göstərir"
+            }
+          ]
+        },
         {
           "version": "3.4.3",
           "notes": [
@@ -61,516 +618,6 @@
             {
               "b": "How you look:",
               "t": "man or woman, your skin colour, a hairdresser and 96 new clothes"
-            }
-          ],
-          "notes2_zh": [
-            {
-              "b": "新游戏：",
-              "t": "选择难度，最高到“无情”"
-            },
-            {
-              "b": "无尽模式：",
-              "t": "每隔几天更难，有政令，也有镇上的礼物"
-            },
-            {
-              "b": "每日一班：",
-              "t": "所有人都一样的一班，还有纪录"
-            },
-            {
-              "b": "高峰时段：",
-              "t": "两分钟倒计时，每个正确的决定都会加秒"
-            },
-            {
-              "b": "新花招：",
-              "t": "伪造的更正单，还有来自错误城镇的灯笼"
-            },
-            {
-              "b": "门口新鲜事：",
-              "t": "谜语、扒手、假硬币等等"
-            },
-            {
-              "b": "镇上：",
-              "t": "一条划艇、更多家具、你家的二楼，还有每个节日的专属音乐"
-            },
-            {
-              "b": "你的外貌：",
-              "t": "男性或女性、肤色、一家理发店，还有96件新衣服"
-            }
-          ],
-          "notes2_hi": [
-            {
-              "b": "नया खेल:",
-              "t": "चुनिए कि कितना कठिन हो, बेरहम तक"
-            },
-            {
-              "b": "अनंत मोड:",
-              "t": "हर कुछ दिन में और कठिन, फ़रमानों और शहर के तोहफ़ों के साथ"
-            },
-            {
-              "b": "आज की पाली:",
-              "t": "एक पाली, सबके लिए एक जैसी, रिकॉर्ड के साथ"
-            },
-            {
-              "b": "भीड़ का समय:",
-              "t": "घड़ी पर दो मिनट, और हर सही फ़ैसला सेकंड जोड़ता है"
-            },
-            {
-              "b": "नई चालें:",
-              "t": "जाली सुधार पर्चियाँ, और ग़लत शहर की लालटेनें"
-            },
-            {
-              "b": "दरवाज़े पर नया:",
-              "t": "पहेलियाँ, एक जेबकतरा, नक़ली सिक्के और बहुत कुछ"
-            },
-            {
-              "b": "शहर में:",
-              "t": "चप्पू वाली नाव, और फ़र्नीचर, आपके घर की ऊपरी मंज़िल, और हर त्योहार का अपना संगीत"
-            },
-            {
-              "b": "आपका रूप:",
-              "t": "पुरुष या महिला, त्वचा का रंग, नाई की दुकान और 96 नए कपड़े"
-            }
-          ],
-          "notes2_es": [
-            {
-              "b": "Partida nueva:",
-              "t": "elige lo difícil que es, hasta Despiadado"
-            },
-            {
-              "b": "Modo infinito:",
-              "t": "más difícil cada pocos días, con decretos y regalos del pueblo"
-            },
-            {
-              "b": "Turno del día:",
-              "t": "un turno, el mismo para todos, con un récord"
-            },
-            {
-              "b": "Hora punta:",
-              "t": "dos minutos en el reloj, y cada decisión correcta suma segundos"
-            },
-            {
-              "b": "Trucos nuevos:",
-              "t": "hojas de corrección falsificadas y faroles del pueblo equivocado"
-            },
-            {
-              "b": "Novedades en la puerta:",
-              "t": "acertijos, un carterista, monedas falsas y más"
-            },
-            {
-              "b": "En el pueblo:",
-              "t": "una barca de remos, más muebles, un piso de arriba para tu casa y música para cada fiesta"
-            },
-            {
-              "b": "Tu aspecto:",
-              "t": "hombre o mujer, el color de tu piel, una peluquería y 96 prendas nuevas"
-            }
-          ],
-          "notes2_fr": [
-            {
-              "b": "Nouvelle partie :",
-              "t": "choisissez la difficulté, jusqu'à Impitoyable"
-            },
-            {
-              "b": "Mode sans fin :",
-              "t": "plus dur tous les quelques jours, avec des décrets et des cadeaux de la ville"
-            },
-            {
-              "b": "Service du jour :",
-              "t": "un seul service, le même pour tout le monde, avec un record"
-            },
-            {
-              "b": "Heure de pointe :",
-              "t": "deux minutes au compteur, et chaque bonne décision ajoute des secondes"
-            },
-            {
-              "b": "Nouvelles ruses :",
-              "t": "de faux rectificatifs et des lanternes de la mauvaise ville"
-            },
-            {
-              "b": "Du nouveau à la porte :",
-              "t": "des énigmes, un pickpocket, de fausses pièces et plus encore"
-            },
-            {
-              "b": "En ville :",
-              "t": "une barque, plus de meubles, un étage pour votre maison et une musique pour chaque fête"
-            },
-            {
-              "b": "Votre apparence :",
-              "t": "homme ou femme, la couleur de votre peau, un coiffeur et 96 nouveaux vêtements"
-            }
-          ],
-          "notes2_ar": [
-            {
-              "b": "لعبة جديدة:",
-              "t": "اختر مدى الصعوبة، حتى «بلا رحمة»"
-            },
-            {
-              "b": "الوضع اللانهائي:",
-              "t": "أصعب كل بضعة أيام، مع مراسيم وهدايا من البلدة"
-            },
-            {
-              "b": "مناوبة اليوم:",
-              "t": "مناوبة واحدة، هي نفسها للجميع، مع رقم قياسي"
-            },
-            {
-              "b": "ساعة الذروة:",
-              "t": "دقيقتان على الساعة، وكل قرار صحيح يضيف ثواني"
-            },
-            {
-              "b": "حيل جديدة:",
-              "t": "أوراق تصحيح مزوّرة، وفوانيس من البلدة الخطأ"
-            },
-            {
-              "b": "جديد عند البوابة:",
-              "t": "ألغاز ونشّال وعملات مزيفة والمزيد"
-            },
-            {
-              "b": "في البلدة:",
-              "t": "قارب تجديف، ومزيد من الأثاث، وطابق علوي لبيتك، وموسيقى لكل عيد"
-            },
-            {
-              "b": "مظهرك:",
-              "t": "رجل أو امرأة، ولون بشرتك، وحلاق، و96 قطعة ملابس جديدة"
-            }
-          ],
-          "notes2_bn": [
-            {
-              "b": "নতুন খেলা:",
-              "t": "কতটা কঠিন হবে বেছে নিন, নির্মম পর্যন্ত"
-            },
-            {
-              "b": "অনন্ত মোড:",
-              "t": "কয়েক দিন পরপর আরও কঠিন, সঙ্গে ফরমান আর শহরের উপহার"
-            },
-            {
-              "b": "আজকের পালা:",
-              "t": "একটা পালা, সবার জন্য একই, রেকর্ডসহ"
-            },
-            {
-              "b": "ভিড়ের সময়:",
-              "t": "ঘড়িতে দুই মিনিট, আর প্রতিটি সঠিক সিদ্ধান্তে সেকেন্ড বাড়ে"
-            },
-            {
-              "b": "নতুন কৌশল:",
-              "t": "জাল সংশোধন চিরকুট, আর ভুল শহরের লণ্ঠন"
-            },
-            {
-              "b": "ফটকে নতুন:",
-              "t": "ধাঁধা, এক পকেটমার, নকল মুদ্রা আর আরও অনেক কিছু"
-            },
-            {
-              "b": "শহরে:",
-              "t": "একটা বৈঠার নৌকা, আরও আসবাব, আপনার বাড়ির দোতলা, আর প্রতিটি উৎসবের নিজস্ব সুর"
-            },
-            {
-              "b": "আপনার চেহারা:",
-              "t": "পুরুষ বা মহিলা, ত্বকের রং, একটি নাপিতের দোকান আর ৯৬টি নতুন পোশাক"
-            }
-          ],
-          "notes2_pt": [
-            {
-              "b": "Novo jogo:",
-              "t": "escolha a dificuldade, até Impiedoso"
-            },
-            {
-              "b": "Modo infinito:",
-              "t": "mais difícil a cada poucos dias, com decretos e presentes da cidade"
-            },
-            {
-              "b": "Turno do dia:",
-              "t": "um turno, o mesmo para todos, com um recorde"
-            },
-            {
-              "b": "Hora do rush:",
-              "t": "dois minutos no relógio, e cada decisão certa soma segundos"
-            },
-            {
-              "b": "Truques novos:",
-              "t": "folhas de correção falsificadas e lanternas da cidade errada"
-            },
-            {
-              "b": "Novidades no portão:",
-              "t": "charadas, um batedor de carteiras, moedas falsas e mais"
-            },
-            {
-              "b": "Na cidade:",
-              "t": "um barco a remo, mais móveis, um andar de cima para a sua casa e música para cada festa"
-            },
-            {
-              "b": "Sua aparência:",
-              "t": "homem ou mulher, a cor da sua pele, um cabeleireiro e 96 roupas novas"
-            }
-          ],
-          "notes2_ru": [
-            {
-              "b": "Новая игра:",
-              "t": "выберите сложность, вплоть до «Беспощадной»"
-            },
-            {
-              "b": "Бесконечный режим:",
-              "t": "каждые несколько дней сложнее, с указами и подарками города"
-            },
-            {
-              "b": "Смена дня:",
-              "t": "одна смена, одинаковая для всех, с рекордом"
-            },
-            {
-              "b": "Час пик:",
-              "t": "две минуты на часах, и каждое верное решение добавляет секунды"
-            },
-            {
-              "b": "Новые уловки:",
-              "t": "поддельные листы исправления и фонари не из того города"
-            },
-            {
-              "b": "Новое у ворот:",
-              "t": "загадки, карманник, фальшивые монеты и не только"
-            },
-            {
-              "b": "В городе:",
-              "t": "гребная лодка, больше мебели, второй этаж для вашего дома и музыка к каждому празднику"
-            },
-            {
-              "b": "Ваша внешность:",
-              "t": "мужчина или женщина, цвет кожи, парикмахерская и 96 новых вещей"
-            }
-          ],
-          "notes2_ur": [
-            {
-              "b": "نیا کھیل:",
-              "t": "چنیے کہ کتنا مشکل ہو، بے رحم تک"
-            },
-            {
-              "b": "لامحدود موڈ:",
-              "t": "ہر چند دن بعد مزید مشکل، فرمانوں اور شہر کے تحفوں کے ساتھ"
-            },
-            {
-              "b": "آج کی شفٹ:",
-              "t": "ایک شفٹ، سب کے لیے ایک جیسی، ریکارڈ کے ساتھ"
-            },
-            {
-              "b": "رش کا وقت:",
-              "t": "گھڑی پر دو منٹ، اور ہر درست فیصلہ سیکنڈ بڑھاتا ہے"
-            },
-            {
-              "b": "نئی چالیں:",
-              "t": "جعلی تصحیحی پرچیاں، اور غلط شہر کی لالٹینیں"
-            },
-            {
-              "b": "پھاٹک پر نیا:",
-              "t": "پہیلیاں، ایک جیب کترا، جعلی سکے اور بہت کچھ"
-            },
-            {
-              "b": "شہر میں:",
-              "t": "چپو والی کشتی، مزید فرنیچر، آپ کے گھر کی بالائی منزل، اور ہر تہوار کی اپنی موسیقی"
-            },
-            {
-              "b": "آپ کا حلیہ:",
-              "t": "مرد یا عورت، جلد کا رنگ، ایک حجام اور 96 نئے کپڑے"
-            }
-          ],
-          "notes2_id": [
-            {
-              "b": "Permainan baru:",
-              "t": "pilih seberapa sulit, sampai Tanpa ampun"
-            },
-            {
-              "b": "Mode tanpa akhir:",
-              "t": "makin sulit setiap beberapa hari, dengan maklumat dan hadiah dari kota"
-            },
-            {
-              "b": "Giliran jaga hari ini:",
-              "t": "satu giliran, sama untuk semua orang, dengan rekor"
-            },
-            {
-              "b": "Jam sibuk:",
-              "t": "dua menit di jam, dan setiap keputusan benar menambah detik"
-            },
-            {
-              "b": "Tipuan baru:",
-              "t": "lembar koreksi palsu, dan lentera dari kota yang salah"
-            },
-            {
-              "b": "Baru di gerbang:",
-              "t": "teka-teki, seorang pencopet, koin palsu, dan lainnya"
-            },
-            {
-              "b": "Di kota:",
-              "t": "perahu dayung, lebih banyak perabot, lantai atas untuk rumahmu, dan musik untuk setiap perayaan"
-            },
-            {
-              "b": "Penampilanmu:",
-              "t": "pria atau wanita, warna kulitmu, penata rambut, dan 96 pakaian baru"
-            }
-          ],
-          "notes2_de": [
-            {
-              "b": "Neues Spiel:",
-              "t": "Wähle, wie schwer es ist, bis hin zu Gnadenlos"
-            },
-            {
-              "b": "Endlosmodus:",
-              "t": "alle paar Tage schwerer, mit Erlassen und Geschenken der Stadt"
-            },
-            {
-              "b": "Schicht des Tages:",
-              "t": "eine Schicht, für alle dieselbe, mit Rekord"
-            },
-            {
-              "b": "Stoßzeit:",
-              "t": "zwei Minuten auf der Uhr, und jede richtige Entscheidung bringt Sekunden"
-            },
-            {
-              "b": "Neue Tricks:",
-              "t": "gefälschte Berichtigungszettel und Laternen aus der falschen Stadt"
-            },
-            {
-              "b": "Neu am Tor:",
-              "t": "Rätsel, ein Taschendieb, falsche Münzen und mehr"
-            },
-            {
-              "b": "In der Stadt:",
-              "t": "ein Ruderboot, mehr Möbel, ein Obergeschoss für dein Haus und Musik zu jedem Fest"
-            },
-            {
-              "b": "Wie du aussiehst:",
-              "t": "Mann oder Frau, deine Hautfarbe, ein Friseur und 96 neue Kleidungsstücke"
-            }
-          ],
-          "notes2_ja": [
-            {
-              "b": "新しいゲーム：",
-              "t": "難しさを選べます。いちばん上は「無慈悲」"
-            },
-            {
-              "b": "エンドレスモード：",
-              "t": "数日ごとに難しくなり、お触れと町からの贈り物も"
-            },
-            {
-              "b": "本日の勤務：",
-              "t": "みんな同じ一回の勤務。記録も残ります"
-            },
-            {
-              "b": "ラッシュアワー：",
-              "t": "持ち時間は2分。正しい判断のたびに秒が増えます"
-            },
-            {
-              "b": "新しい手口：",
-              "t": "偽の訂正票と、別の町のランタン"
-            },
-            {
-              "b": "門の新顔：",
-              "t": "なぞなぞ、スリ、偽の硬貨など"
-            },
-            {
-              "b": "町では：",
-              "t": "手漕ぎボート、増えた家具、自宅の2階、そして祭りごとの音楽"
-            },
-            {
-              "b": "あなたの見た目：",
-              "t": "男性か女性か、肌の色、理髪店、そして新しい服96着"
-            }
-          ],
-          "notes2_nl": [
-            {
-              "b": "Nieuw spel:",
-              "t": "kies hoe moeilijk het is, tot en met Genadeloos"
-            },
-            {
-              "b": "Eindeloze modus:",
-              "t": "om de paar dagen moeilijker, met bevelen en geschenken van het stadje"
-            },
-            {
-              "b": "Dienst van de dag:",
-              "t": "één dienst, voor iedereen dezelfde, met een record"
-            },
-            {
-              "b": "Spitsuur:",
-              "t": "twee minuten op de klok, en elke juiste beslissing geeft seconden erbij"
-            },
-            {
-              "b": "Nieuwe trucs:",
-              "t": "vervalste correctiebewijzen, en lantaarns uit de verkeerde stad"
-            },
-            {
-              "b": "Nieuw aan de poort:",
-              "t": "raadsels, een zakkenroller, valse munten en meer"
-            },
-            {
-              "b": "In de stad:",
-              "t": "een roeiboot, meer meubels, een bovenverdieping voor je huis en muziek bij elk feest"
-            },
-            {
-              "b": "Hoe je eruitziet:",
-              "t": "man of vrouw, je huidskleur, een kapper en 96 nieuwe kledingstukken"
-            }
-          ],
-          "notes2_tr": [
-            {
-              "b": "Yeni oyun:",
-              "t": "ne kadar zor olacağını seç, Acımasız'a kadar"
-            },
-            {
-              "b": "Sonsuz mod:",
-              "t": "birkaç günde bir daha zor, fermanlar ve kasabanın hediyeleriyle"
-            },
-            {
-              "b": "Günün vardiyası:",
-              "t": "herkes için aynı olan tek bir vardiya, rekoruyla"
-            },
-            {
-              "b": "Yoğun saat:",
-              "t": "saatte iki dakika var, her doğru karar saniye ekler"
-            },
-            {
-              "b": "Yeni hileler:",
-              "t": "sahte düzeltme fişleri ve yanlış kasabadan fenerler"
-            },
-            {
-              "b": "Kapıda yeni:",
-              "t": "bilmeceler, bir yankesici, sahte paralar ve dahası"
-            },
-            {
-              "b": "Kasabada:",
-              "t": "bir kayık, daha çok mobilya, evine bir üst kat ve her bayrama özel müzik"
-            },
-            {
-              "b": "Görünüşün:",
-              "t": "erkek ya da kadın, ten rengin, bir kuaför ve 96 yeni giysi"
-            }
-          ],
-          "notes2_az": [
-            {
-              "b": "Yeni oyun:",
-              "t": "nə qədər çətin olacağını seçin, Amansıza qədər"
-            },
-            {
-              "b": "Sonsuz rejim:",
-              "t": "bir neçə gündən bir daha çətin, fərmanlar və şəhərin hədiyyələri ilə"
-            },
-            {
-              "b": "Günün növbəsi:",
-              "t": "hamı üçün eyni olan bir növbə, rekordu ilə"
-            },
-            {
-              "b": "Sıx saat:",
-              "t": "saatda iki dəqiqə var, hər düzgün qərar saniyələr əlavə edir"
-            },
-            {
-              "b": "Yeni hiylələr:",
-              "t": "saxta düzəliş vərəqələri və başqa şəhərin fənərləri"
-            },
-            {
-              "b": "Darvazada yeni:",
-              "t": "tapmacalar, bir cibgir, saxta sikkələr və daha çoxu"
-            },
-            {
-              "b": "Şəhərdə:",
-              "t": "avarlı qayıq, daha çox mebel, evinizə ikinci mərtəbə və hər bayrama öz musiqisi"
-            },
-            {
-              "b": "Görünüşünüz:",
-              "t": "kişi və ya qadın, dərinizin rəngi, bərbər və 96 yeni geyim"
             }
           ]
         },
@@ -957,16 +1004,573 @@
       ],
       "files": {
         "android": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.3/Wickgate.apk",
-          "sha256": "2a4054719fc4e9d5644a29ce2ab3a7451818d3de8e28d457d57497d2a5bb1d20",
-          "size": 73127749
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.4/Wickgate.apk",
+          "sha256": "24ada377709b68adb5f50708d69f7c9e680caf696e91000aee549a8dcd5d9125",
+          "size": 73420384
         }
       }
     },
     "native": {
-      "version": "3.4.3",
+      "version": "3.4.4",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.4.4",
+          "notes": [
+            "On a phone: slide through every page with your finger",
+            "In Settings: a slider for the size of all text and buttons",
+            "At the gate: three mixed-up bags, and old passes with a story, true or not",
+            "Puzzle round: five puzzles of the gate in a row, easy or hard",
+            "On the cave lake: moving light in the water, and letters in bottles",
+            "Dark street: when the lamps in town are out, you can light them again",
+            "After your shift: a note says what waits for you in town tonight",
+            "Achievements: a bar shows how far you are"
+          ],
+          "notes2": [
+            {
+              "b": "On a phone:",
+              "t": "slide through every page with your finger"
+            },
+            {
+              "b": "In Settings:",
+              "t": "a slider for the size of all text and buttons"
+            },
+            {
+              "b": "At the gate:",
+              "t": "three mixed-up bags, and old passes with a story, true or not"
+            },
+            {
+              "b": "Puzzle round:",
+              "t": "five puzzles of the gate in a row, easy or hard"
+            },
+            {
+              "b": "On the cave lake:",
+              "t": "moving light in the water, and letters in bottles"
+            },
+            {
+              "b": "Dark street:",
+              "t": "when the lamps in town are out, you can light them again"
+            },
+            {
+              "b": "After your shift:",
+              "t": "a note says what waits for you in town tonight"
+            },
+            {
+              "b": "Achievements:",
+              "t": "a bar shows how far you are"
+            }
+          ],
+          "notes2_zh": [
+            {
+              "b": "在手机上：",
+              "t": "每一页都可以用手指滑动"
+            },
+            {
+              "b": "设置里：",
+              "t": "用滑块调整所有文字和按钮的大小"
+            },
+            {
+              "b": "在门口：",
+              "t": "三个弄混的包，还有带着故事的旧通行证，真假难说"
+            },
+            {
+              "b": "谜题挑战：",
+              "t": "连续五道门口的谜题，简单或困难"
+            },
+            {
+              "b": "在洞中湖上：",
+              "t": "水中流动的光，还有瓶子里的信"
+            },
+            {
+              "b": "黑暗的街道：",
+              "t": "镇上的街灯灭了，你可以把它们重新点亮"
+            },
+            {
+              "b": "当班结束后：",
+              "t": "一张字条告诉你今晚镇上有什么在等你"
+            },
+            {
+              "b": "成就：",
+              "t": "进度条显示你完成了多少"
+            }
+          ],
+          "notes2_hi": [
+            {
+              "b": "फ़ोन पर:",
+              "t": "हर पन्ने को उँगली से सरकाइए"
+            },
+            {
+              "b": "सेटिंग्स में:",
+              "t": "सारे टेक्स्ट और बटन के आकार के लिए एक स्लाइडर"
+            },
+            {
+              "b": "दरवाज़े पर:",
+              "t": "आपस में मिल गए तीन थैले, और कहानी वाले पुराने पास, सच्ची हो या नहीं"
+            },
+            {
+              "b": "पहेली दौर:",
+              "t": "दरवाज़े की पाँच पहेलियाँ एक के बाद एक, आसान या मुश्किल"
+            },
+            {
+              "b": "गुफा की झील पर:",
+              "t": "पानी में चलती रोशनी, और बोतलों में चिट्ठियाँ"
+            },
+            {
+              "b": "अँधेरी गली:",
+              "t": "जब शहर के दीये बुझे हों, आप उन्हें फिर से जला सकते हैं"
+            },
+            {
+              "b": "पाली के बाद:",
+              "t": "एक पर्ची बताती है कि आज रात शहर में आपके लिए क्या है"
+            },
+            {
+              "b": "उपलब्धियाँ:",
+              "t": "एक पट्टी दिखाती है कि आप कहाँ तक पहुँचे"
+            }
+          ],
+          "notes2_es": [
+            {
+              "b": "En el móvil:",
+              "t": "desliza cualquier página con el dedo"
+            },
+            {
+              "b": "En Ajustes:",
+              "t": "un control para el tamaño del texto y los botones"
+            },
+            {
+              "b": "En la puerta:",
+              "t": "tres bolsas mezcladas, y pases viejos con una historia, cierta o no"
+            },
+            {
+              "b": "Ronda de acertijos:",
+              "t": "cinco acertijos de la puerta seguidos, fáciles o difíciles"
+            },
+            {
+              "b": "En el lago de la cueva:",
+              "t": "luz que se mueve en el agua, y cartas en botellas"
+            },
+            {
+              "b": "Calle a oscuras:",
+              "t": "cuando las farolas del pueblo están apagadas, puedes volver a encenderlas"
+            },
+            {
+              "b": "Después del turno:",
+              "t": "una nota dice qué te espera esta noche en el pueblo"
+            },
+            {
+              "b": "Logros:",
+              "t": "una barra muestra cuánto llevas"
+            }
+          ],
+          "notes2_fr": [
+            {
+              "b": "Sur un téléphone :",
+              "t": "faites glisser chaque page avec le doigt"
+            },
+            {
+              "b": "Dans les paramètres :",
+              "t": "un curseur pour la taille du texte et des boutons"
+            },
+            {
+              "b": "À la porte :",
+              "t": "trois sacs mélangés, et de vieux laissez-passer avec une histoire, vraie ou non"
+            },
+            {
+              "b": "Tournée d'énigmes :",
+              "t": "cinq énigmes de la porte à la suite, faciles ou difficiles"
+            },
+            {
+              "b": "Sur le lac souterrain :",
+              "t": "une lumière qui bouge dans l'eau, et des lettres dans des bouteilles"
+            },
+            {
+              "b": "Rue sombre :",
+              "t": "quand les réverbères de la ville sont éteints, vous pouvez les rallumer"
+            },
+            {
+              "b": "Après le service :",
+              "t": "un mot dit ce qui vous attend en ville ce soir"
+            },
+            {
+              "b": "Succès :",
+              "t": "une barre montre où vous en êtes"
+            }
+          ],
+          "notes2_ar": [
+            {
+              "b": "على الهاتف:",
+              "t": "مرّر أي صفحة بإصبعك"
+            },
+            {
+              "b": "في الإعدادات:",
+              "t": "شريط لتغيير حجم كل النصوص والأزرار"
+            },
+            {
+              "b": "عند البوابة:",
+              "t": "ثلاث حقائب اختلطت، وتصاريح قديمة مع حكاية، صادقة أو لا"
+            },
+            {
+              "b": "جولة الألغاز:",
+              "t": "خمسة ألغاز من البوابة على التوالي، سهلة أو صعبة"
+            },
+            {
+              "b": "في بحيرة الكهف:",
+              "t": "ضوء يتحرك في الماء، ورسائل في زجاجات"
+            },
+            {
+              "b": "شارع مظلم:",
+              "t": "إذا انطفأت مصابيح البلدة يمكنك أن تضيئها من جديد"
+            },
+            {
+              "b": "بعد المناوبة:",
+              "t": "ورقة تخبرك بما ينتظرك في البلدة الليلة"
+            },
+            {
+              "b": "الإنجازات:",
+              "t": "شريط يوضح إلى أين وصلت"
+            }
+          ],
+          "notes2_bn": [
+            {
+              "b": "ফোনে:",
+              "t": "প্রতিটি পাতা আঙুল দিয়ে সরান"
+            },
+            {
+              "b": "সেটিংসে:",
+              "t": "সব লেখা ও বোতামের আকারের জন্য একটা স্লাইডার"
+            },
+            {
+              "b": "ফটকে:",
+              "t": "গুলিয়ে যাওয়া তিনটি ব্যাগ, আর গল্পসহ পুরোনো পাস, সত্যি হোক বা না হোক"
+            },
+            {
+              "b": "ধাঁধার আসর:",
+              "t": "ফটকের পাঁচটি ধাঁধা পরপর, সহজ বা কঠিন"
+            },
+            {
+              "b": "গুহার হ্রদে:",
+              "t": "জলে নড়তে থাকা আলো, আর বোতলে চিঠি"
+            },
+            {
+              "b": "অন্ধকার রাস্তা:",
+              "t": "শহরের বাতি নিভে গেলে আপনি আবার জ্বালাতে পারেন"
+            },
+            {
+              "b": "পালার পরে:",
+              "t": "একটা চিরকুট বলে দেয় আজ রাতে শহরে আপনার জন্য কী আছে"
+            },
+            {
+              "b": "অর্জন:",
+              "t": "একটা দাগ দেখায় আপনি কতদূর এগিয়েছেন"
+            }
+          ],
+          "notes2_pt": [
+            {
+              "b": "No celular:",
+              "t": "deslize qualquer página com o dedo"
+            },
+            {
+              "b": "Em Configurações:",
+              "t": "um controle para o tamanho do texto e dos botões"
+            },
+            {
+              "b": "No portão:",
+              "t": "três bolsas trocadas, e passes antigos com uma história, verdadeira ou não"
+            },
+            {
+              "b": "Rodada de enigmas:",
+              "t": "cinco enigmas do portão seguidos, fáceis ou difíceis"
+            },
+            {
+              "b": "No lago da caverna:",
+              "t": "luz que se move na água, e cartas em garrafas"
+            },
+            {
+              "b": "Rua escura:",
+              "t": "quando os lampiões da cidade estão apagados, você pode acendê-los de novo"
+            },
+            {
+              "b": "Depois do turno:",
+              "t": "um bilhete diz o que espera por você na cidade hoje à noite"
+            },
+            {
+              "b": "Conquistas:",
+              "t": "uma barra mostra o quanto você já fez"
+            }
+          ],
+          "notes2_ru": [
+            {
+              "b": "На телефоне:",
+              "t": "любую страницу можно листать пальцем"
+            },
+            {
+              "b": "В настройках:",
+              "t": "ползунок для размера текста и кнопок"
+            },
+            {
+              "b": "У ворот:",
+              "t": "три перепутанные сумки и старые пропуска с историей, правдивой или нет"
+            },
+            {
+              "b": "Раунд загадок:",
+              "t": "пять загадок у ворот подряд, лёгкие или трудные"
+            },
+            {
+              "b": "На пещерном озере:",
+              "t": "движущийся свет в воде и письма в бутылках"
+            },
+            {
+              "b": "Тёмная улица:",
+              "t": "если фонари в городе погасли, вы можете снова их зажечь"
+            },
+            {
+              "b": "После смены:",
+              "t": "записка подскажет, что ждёт вас вечером в городе"
+            },
+            {
+              "b": "Достижения:",
+              "t": "полоска показывает, сколько уже сделано"
+            }
+          ],
+          "notes2_ur": [
+            {
+              "b": "فون پر:",
+              "t": "ہر صفحہ انگلی سے سرکائیں"
+            },
+            {
+              "b": "ترتیبات میں:",
+              "t": "تمام متن اور بٹنوں کے سائز کے لیے ایک سلائیڈر"
+            },
+            {
+              "b": "پھاٹک پر:",
+              "t": "آپس میں مل جانے والے تین تھیلے، اور کہانی والے پرانے پاس، سچی ہو یا نہیں"
+            },
+            {
+              "b": "پہیلیوں کا دور:",
+              "t": "پھاٹک کی پانچ پہیلیاں ایک کے بعد ایک، آسان یا مشکل"
+            },
+            {
+              "b": "غار کی جھیل پر:",
+              "t": "پانی میں ہلتی روشنی، اور بوتلوں میں خط"
+            },
+            {
+              "b": "اندھیری گلی:",
+              "t": "جب شہر کے چراغ بجھے ہوں تو آپ انہیں پھر سے جلا سکتے ہیں"
+            },
+            {
+              "b": "شفٹ کے بعد:",
+              "t": "ایک پرچی بتاتی ہے کہ آج رات شہر میں آپ کے لیے کیا ہے"
+            },
+            {
+              "b": "کامیابیاں:",
+              "t": "ایک پٹی دکھاتی ہے کہ آپ کہاں تک پہنچے"
+            }
+          ],
+          "notes2_id": [
+            {
+              "b": "Di ponsel:",
+              "t": "geser setiap halaman dengan jarimu"
+            },
+            {
+              "b": "Di Pengaturan:",
+              "t": "penggeser untuk ukuran semua teks dan tombol"
+            },
+            {
+              "b": "Di gerbang:",
+              "t": "tiga tas yang tertukar, dan pas lama dengan sebuah cerita, benar atau tidak"
+            },
+            {
+              "b": "Babak teka-teki:",
+              "t": "lima teka-teki gerbang berturut-turut, mudah atau sulit"
+            },
+            {
+              "b": "Di danau gua:",
+              "t": "cahaya yang bergerak di air, dan surat dalam botol"
+            },
+            {
+              "b": "Jalan gelap:",
+              "t": "kalau lampu di kota padam, kamu bisa menyalakannya lagi"
+            },
+            {
+              "b": "Setelah giliran jaga:",
+              "t": "secarik catatan memberi tahu apa yang menunggumu di kota malam ini"
+            },
+            {
+              "b": "Pencapaian:",
+              "t": "sebuah bilah menunjukkan sudah sejauh mana kamu"
+            }
+          ],
+          "notes2_de": [
+            {
+              "b": "Auf dem Handy:",
+              "t": "wische mit dem Finger durch jede Seite"
+            },
+            {
+              "b": "In den Einstellungen:",
+              "t": "ein Regler für die Größe von Text und Tasten"
+            },
+            {
+              "b": "Am Tor:",
+              "t": "drei vertauschte Taschen, und alte Pässe mit einer Geschichte, wahr oder nicht"
+            },
+            {
+              "b": "Rätselrunde:",
+              "t": "fünf Rätsel vom Tor hintereinander, leicht oder schwer"
+            },
+            {
+              "b": "Auf dem Höhlensee:",
+              "t": "bewegtes Licht im Wasser und Briefe in Flaschen"
+            },
+            {
+              "b": "Dunkle Straße:",
+              "t": "wenn die Laternen in der Stadt aus sind, kannst du sie wieder anzünden"
+            },
+            {
+              "b": "Nach der Schicht:",
+              "t": "ein Zettel sagt, was heute Abend in der Stadt auf dich wartet"
+            },
+            {
+              "b": "Erfolge:",
+              "t": "ein Balken zeigt, wie weit du bist"
+            }
+          ],
+          "notes2_ja": [
+            {
+              "b": "スマホで：",
+              "t": "どのページも指でスクロールできます"
+            },
+            {
+              "b": "設定で：",
+              "t": "すべての文字とボタンの大きさをスライダーで変えられます"
+            },
+            {
+              "b": "門では：",
+              "t": "入れかわった三つのかばん、そして本当か嘘かわからない話つきの古い通行証"
+            },
+            {
+              "b": "なぞときラウンド：",
+              "t": "門のなぞを五つ続けて。やさしいか、むずかしいか"
+            },
+            {
+              "b": "洞窟の湖で：",
+              "t": "水の中でゆれる光と、瓶に入った手紙"
+            },
+            {
+              "b": "暗い通り：",
+              "t": "町の街灯が消えていたら、また灯すことができます"
+            },
+            {
+              "b": "勤務のあとに：",
+              "t": "今夜、町で何が待っているかをメモが教えてくれます"
+            },
+            {
+              "b": "実績：",
+              "t": "どこまで進んだかがバーでわかります"
+            }
+          ],
+          "notes2_nl": [
+            {
+              "b": "Op een telefoon:",
+              "t": "schuif met je vinger door elke pagina"
+            },
+            {
+              "b": "Bij Instellingen:",
+              "t": "een schuif voor de grootte van alle tekst en knoppen"
+            },
+            {
+              "b": "Aan de poort:",
+              "t": "drie verwisselde tassen, en oude passen met een verhaal, waar of niet"
+            },
+            {
+              "b": "Puzzelronde:",
+              "t": "vijf puzzels van de poort achter elkaar, makkelijk of moeilijk"
+            },
+            {
+              "b": "Op het grotmeer:",
+              "t": "bewegend licht in het water, en brieven in flessen"
+            },
+            {
+              "b": "Donkere straat:",
+              "t": "als de lantaarns in de stad uit zijn, kun je ze weer aansteken"
+            },
+            {
+              "b": "Na je dienst:",
+              "t": "een briefje zegt wat er vanavond in de stad op je wacht"
+            },
+            {
+              "b": "Prestaties:",
+              "t": "een balk laat zien hoe ver je bent"
+            }
+          ],
+          "notes2_tr": [
+            {
+              "b": "Telefonda:",
+              "t": "her sayfayı parmağınla kaydır"
+            },
+            {
+              "b": "Ayarlarda:",
+              "t": "tüm yazıların ve düğmelerin boyutu için bir sürgü"
+            },
+            {
+              "b": "Kapıda:",
+              "t": "karışmış üç çanta ve doğru ya da uydurma bir hikâyeyle gelen eski geçiş belgeleri"
+            },
+            {
+              "b": "Bulmaca turu:",
+              "t": "art arda beş kapı bulmacası, kolay ya da zor"
+            },
+            {
+              "b": "Mağara gölünde:",
+              "t": "suda kıpırdayan ışık ve şişelerde mektuplar"
+            },
+            {
+              "b": "Karanlık sokak:",
+              "t": "kasabanın lambaları sönünce onları yeniden yakabilirsin"
+            },
+            {
+              "b": "Vardiyadan sonra:",
+              "t": "bir not, bu akşam kasabada seni neyin beklediğini söyler"
+            },
+            {
+              "b": "Başarımlar:",
+              "t": "bir çubuk ne kadar ilerlediğini gösterir"
+            }
+          ],
+          "notes2_az": [
+            {
+              "b": "Telefonda:",
+              "t": "hər səhifəni barmağınızla sürüşdürün"
+            },
+            {
+              "b": "Ayarlarda:",
+              "t": "bütün yazı və düymələrin ölçüsü üçün sürgü"
+            },
+            {
+              "b": "Darvazada:",
+              "t": "üç qarışmış çanta və doğru ya da uydurma hekayəli köhnə icazələr"
+            },
+            {
+              "b": "Tapmaca turu:",
+              "t": "ard-arda beş darvaza tapmacası, asan və ya çətin"
+            },
+            {
+              "b": "Mağara gölündə:",
+              "t": "suda tərpənən işıq və şüşələrdə məktublar"
+            },
+            {
+              "b": "Qaranlıq küçə:",
+              "t": "şəhərin lampaları sönəndə onları yenidən yandıra bilərsiniz"
+            },
+            {
+              "b": "Növbədən sonra:",
+              "t": "bir qeyd bu axşam şəhərdə sizi nəyin gözlədiyini deyir"
+            },
+            {
+              "b": "Nailiyyətlər:",
+              "t": "bir zolaq nə qədər irəlilədiyinizi göstərir"
+            }
+          ]
+        },
         {
           "version": "3.4.3",
           "notes": [
@@ -1011,516 +1615,6 @@
             {
               "b": "How you look:",
               "t": "man or woman, your skin colour, a hairdresser and 96 new clothes"
-            }
-          ],
-          "notes2_zh": [
-            {
-              "b": "新游戏：",
-              "t": "选择难度，最高到“无情”"
-            },
-            {
-              "b": "无尽模式：",
-              "t": "每隔几天更难，有政令，也有镇上的礼物"
-            },
-            {
-              "b": "每日一班：",
-              "t": "所有人都一样的一班，还有纪录"
-            },
-            {
-              "b": "高峰时段：",
-              "t": "两分钟倒计时，每个正确的决定都会加秒"
-            },
-            {
-              "b": "新花招：",
-              "t": "伪造的更正单，还有来自错误城镇的灯笼"
-            },
-            {
-              "b": "门口新鲜事：",
-              "t": "谜语、扒手、假硬币等等"
-            },
-            {
-              "b": "镇上：",
-              "t": "一条划艇、更多家具、你家的二楼，还有每个节日的专属音乐"
-            },
-            {
-              "b": "你的外貌：",
-              "t": "男性或女性、肤色、一家理发店，还有96件新衣服"
-            }
-          ],
-          "notes2_hi": [
-            {
-              "b": "नया खेल:",
-              "t": "चुनिए कि कितना कठिन हो, बेरहम तक"
-            },
-            {
-              "b": "अनंत मोड:",
-              "t": "हर कुछ दिन में और कठिन, फ़रमानों और शहर के तोहफ़ों के साथ"
-            },
-            {
-              "b": "आज की पाली:",
-              "t": "एक पाली, सबके लिए एक जैसी, रिकॉर्ड के साथ"
-            },
-            {
-              "b": "भीड़ का समय:",
-              "t": "घड़ी पर दो मिनट, और हर सही फ़ैसला सेकंड जोड़ता है"
-            },
-            {
-              "b": "नई चालें:",
-              "t": "जाली सुधार पर्चियाँ, और ग़लत शहर की लालटेनें"
-            },
-            {
-              "b": "दरवाज़े पर नया:",
-              "t": "पहेलियाँ, एक जेबकतरा, नक़ली सिक्के और बहुत कुछ"
-            },
-            {
-              "b": "शहर में:",
-              "t": "चप्पू वाली नाव, और फ़र्नीचर, आपके घर की ऊपरी मंज़िल, और हर त्योहार का अपना संगीत"
-            },
-            {
-              "b": "आपका रूप:",
-              "t": "पुरुष या महिला, त्वचा का रंग, नाई की दुकान और 96 नए कपड़े"
-            }
-          ],
-          "notes2_es": [
-            {
-              "b": "Partida nueva:",
-              "t": "elige lo difícil que es, hasta Despiadado"
-            },
-            {
-              "b": "Modo infinito:",
-              "t": "más difícil cada pocos días, con decretos y regalos del pueblo"
-            },
-            {
-              "b": "Turno del día:",
-              "t": "un turno, el mismo para todos, con un récord"
-            },
-            {
-              "b": "Hora punta:",
-              "t": "dos minutos en el reloj, y cada decisión correcta suma segundos"
-            },
-            {
-              "b": "Trucos nuevos:",
-              "t": "hojas de corrección falsificadas y faroles del pueblo equivocado"
-            },
-            {
-              "b": "Novedades en la puerta:",
-              "t": "acertijos, un carterista, monedas falsas y más"
-            },
-            {
-              "b": "En el pueblo:",
-              "t": "una barca de remos, más muebles, un piso de arriba para tu casa y música para cada fiesta"
-            },
-            {
-              "b": "Tu aspecto:",
-              "t": "hombre o mujer, el color de tu piel, una peluquería y 96 prendas nuevas"
-            }
-          ],
-          "notes2_fr": [
-            {
-              "b": "Nouvelle partie :",
-              "t": "choisissez la difficulté, jusqu'à Impitoyable"
-            },
-            {
-              "b": "Mode sans fin :",
-              "t": "plus dur tous les quelques jours, avec des décrets et des cadeaux de la ville"
-            },
-            {
-              "b": "Service du jour :",
-              "t": "un seul service, le même pour tout le monde, avec un record"
-            },
-            {
-              "b": "Heure de pointe :",
-              "t": "deux minutes au compteur, et chaque bonne décision ajoute des secondes"
-            },
-            {
-              "b": "Nouvelles ruses :",
-              "t": "de faux rectificatifs et des lanternes de la mauvaise ville"
-            },
-            {
-              "b": "Du nouveau à la porte :",
-              "t": "des énigmes, un pickpocket, de fausses pièces et plus encore"
-            },
-            {
-              "b": "En ville :",
-              "t": "une barque, plus de meubles, un étage pour votre maison et une musique pour chaque fête"
-            },
-            {
-              "b": "Votre apparence :",
-              "t": "homme ou femme, la couleur de votre peau, un coiffeur et 96 nouveaux vêtements"
-            }
-          ],
-          "notes2_ar": [
-            {
-              "b": "لعبة جديدة:",
-              "t": "اختر مدى الصعوبة، حتى «بلا رحمة»"
-            },
-            {
-              "b": "الوضع اللانهائي:",
-              "t": "أصعب كل بضعة أيام، مع مراسيم وهدايا من البلدة"
-            },
-            {
-              "b": "مناوبة اليوم:",
-              "t": "مناوبة واحدة، هي نفسها للجميع، مع رقم قياسي"
-            },
-            {
-              "b": "ساعة الذروة:",
-              "t": "دقيقتان على الساعة، وكل قرار صحيح يضيف ثواني"
-            },
-            {
-              "b": "حيل جديدة:",
-              "t": "أوراق تصحيح مزوّرة، وفوانيس من البلدة الخطأ"
-            },
-            {
-              "b": "جديد عند البوابة:",
-              "t": "ألغاز ونشّال وعملات مزيفة والمزيد"
-            },
-            {
-              "b": "في البلدة:",
-              "t": "قارب تجديف، ومزيد من الأثاث، وطابق علوي لبيتك، وموسيقى لكل عيد"
-            },
-            {
-              "b": "مظهرك:",
-              "t": "رجل أو امرأة، ولون بشرتك، وحلاق، و96 قطعة ملابس جديدة"
-            }
-          ],
-          "notes2_bn": [
-            {
-              "b": "নতুন খেলা:",
-              "t": "কতটা কঠিন হবে বেছে নিন, নির্মম পর্যন্ত"
-            },
-            {
-              "b": "অনন্ত মোড:",
-              "t": "কয়েক দিন পরপর আরও কঠিন, সঙ্গে ফরমান আর শহরের উপহার"
-            },
-            {
-              "b": "আজকের পালা:",
-              "t": "একটা পালা, সবার জন্য একই, রেকর্ডসহ"
-            },
-            {
-              "b": "ভিড়ের সময়:",
-              "t": "ঘড়িতে দুই মিনিট, আর প্রতিটি সঠিক সিদ্ধান্তে সেকেন্ড বাড়ে"
-            },
-            {
-              "b": "নতুন কৌশল:",
-              "t": "জাল সংশোধন চিরকুট, আর ভুল শহরের লণ্ঠন"
-            },
-            {
-              "b": "ফটকে নতুন:",
-              "t": "ধাঁধা, এক পকেটমার, নকল মুদ্রা আর আরও অনেক কিছু"
-            },
-            {
-              "b": "শহরে:",
-              "t": "একটা বৈঠার নৌকা, আরও আসবাব, আপনার বাড়ির দোতলা, আর প্রতিটি উৎসবের নিজস্ব সুর"
-            },
-            {
-              "b": "আপনার চেহারা:",
-              "t": "পুরুষ বা মহিলা, ত্বকের রং, একটি নাপিতের দোকান আর ৯৬টি নতুন পোশাক"
-            }
-          ],
-          "notes2_pt": [
-            {
-              "b": "Novo jogo:",
-              "t": "escolha a dificuldade, até Impiedoso"
-            },
-            {
-              "b": "Modo infinito:",
-              "t": "mais difícil a cada poucos dias, com decretos e presentes da cidade"
-            },
-            {
-              "b": "Turno do dia:",
-              "t": "um turno, o mesmo para todos, com um recorde"
-            },
-            {
-              "b": "Hora do rush:",
-              "t": "dois minutos no relógio, e cada decisão certa soma segundos"
-            },
-            {
-              "b": "Truques novos:",
-              "t": "folhas de correção falsificadas e lanternas da cidade errada"
-            },
-            {
-              "b": "Novidades no portão:",
-              "t": "charadas, um batedor de carteiras, moedas falsas e mais"
-            },
-            {
-              "b": "Na cidade:",
-              "t": "um barco a remo, mais móveis, um andar de cima para a sua casa e música para cada festa"
-            },
-            {
-              "b": "Sua aparência:",
-              "t": "homem ou mulher, a cor da sua pele, um cabeleireiro e 96 roupas novas"
-            }
-          ],
-          "notes2_ru": [
-            {
-              "b": "Новая игра:",
-              "t": "выберите сложность, вплоть до «Беспощадной»"
-            },
-            {
-              "b": "Бесконечный режим:",
-              "t": "каждые несколько дней сложнее, с указами и подарками города"
-            },
-            {
-              "b": "Смена дня:",
-              "t": "одна смена, одинаковая для всех, с рекордом"
-            },
-            {
-              "b": "Час пик:",
-              "t": "две минуты на часах, и каждое верное решение добавляет секунды"
-            },
-            {
-              "b": "Новые уловки:",
-              "t": "поддельные листы исправления и фонари не из того города"
-            },
-            {
-              "b": "Новое у ворот:",
-              "t": "загадки, карманник, фальшивые монеты и не только"
-            },
-            {
-              "b": "В городе:",
-              "t": "гребная лодка, больше мебели, второй этаж для вашего дома и музыка к каждому празднику"
-            },
-            {
-              "b": "Ваша внешность:",
-              "t": "мужчина или женщина, цвет кожи, парикмахерская и 96 новых вещей"
-            }
-          ],
-          "notes2_ur": [
-            {
-              "b": "نیا کھیل:",
-              "t": "چنیے کہ کتنا مشکل ہو، بے رحم تک"
-            },
-            {
-              "b": "لامحدود موڈ:",
-              "t": "ہر چند دن بعد مزید مشکل، فرمانوں اور شہر کے تحفوں کے ساتھ"
-            },
-            {
-              "b": "آج کی شفٹ:",
-              "t": "ایک شفٹ، سب کے لیے ایک جیسی، ریکارڈ کے ساتھ"
-            },
-            {
-              "b": "رش کا وقت:",
-              "t": "گھڑی پر دو منٹ، اور ہر درست فیصلہ سیکنڈ بڑھاتا ہے"
-            },
-            {
-              "b": "نئی چالیں:",
-              "t": "جعلی تصحیحی پرچیاں، اور غلط شہر کی لالٹینیں"
-            },
-            {
-              "b": "پھاٹک پر نیا:",
-              "t": "پہیلیاں، ایک جیب کترا، جعلی سکے اور بہت کچھ"
-            },
-            {
-              "b": "شہر میں:",
-              "t": "چپو والی کشتی، مزید فرنیچر، آپ کے گھر کی بالائی منزل، اور ہر تہوار کی اپنی موسیقی"
-            },
-            {
-              "b": "آپ کا حلیہ:",
-              "t": "مرد یا عورت، جلد کا رنگ، ایک حجام اور 96 نئے کپڑے"
-            }
-          ],
-          "notes2_id": [
-            {
-              "b": "Permainan baru:",
-              "t": "pilih seberapa sulit, sampai Tanpa ampun"
-            },
-            {
-              "b": "Mode tanpa akhir:",
-              "t": "makin sulit setiap beberapa hari, dengan maklumat dan hadiah dari kota"
-            },
-            {
-              "b": "Giliran jaga hari ini:",
-              "t": "satu giliran, sama untuk semua orang, dengan rekor"
-            },
-            {
-              "b": "Jam sibuk:",
-              "t": "dua menit di jam, dan setiap keputusan benar menambah detik"
-            },
-            {
-              "b": "Tipuan baru:",
-              "t": "lembar koreksi palsu, dan lentera dari kota yang salah"
-            },
-            {
-              "b": "Baru di gerbang:",
-              "t": "teka-teki, seorang pencopet, koin palsu, dan lainnya"
-            },
-            {
-              "b": "Di kota:",
-              "t": "perahu dayung, lebih banyak perabot, lantai atas untuk rumahmu, dan musik untuk setiap perayaan"
-            },
-            {
-              "b": "Penampilanmu:",
-              "t": "pria atau wanita, warna kulitmu, penata rambut, dan 96 pakaian baru"
-            }
-          ],
-          "notes2_de": [
-            {
-              "b": "Neues Spiel:",
-              "t": "Wähle, wie schwer es ist, bis hin zu Gnadenlos"
-            },
-            {
-              "b": "Endlosmodus:",
-              "t": "alle paar Tage schwerer, mit Erlassen und Geschenken der Stadt"
-            },
-            {
-              "b": "Schicht des Tages:",
-              "t": "eine Schicht, für alle dieselbe, mit Rekord"
-            },
-            {
-              "b": "Stoßzeit:",
-              "t": "zwei Minuten auf der Uhr, und jede richtige Entscheidung bringt Sekunden"
-            },
-            {
-              "b": "Neue Tricks:",
-              "t": "gefälschte Berichtigungszettel und Laternen aus der falschen Stadt"
-            },
-            {
-              "b": "Neu am Tor:",
-              "t": "Rätsel, ein Taschendieb, falsche Münzen und mehr"
-            },
-            {
-              "b": "In der Stadt:",
-              "t": "ein Ruderboot, mehr Möbel, ein Obergeschoss für dein Haus und Musik zu jedem Fest"
-            },
-            {
-              "b": "Wie du aussiehst:",
-              "t": "Mann oder Frau, deine Hautfarbe, ein Friseur und 96 neue Kleidungsstücke"
-            }
-          ],
-          "notes2_ja": [
-            {
-              "b": "新しいゲーム：",
-              "t": "難しさを選べます。いちばん上は「無慈悲」"
-            },
-            {
-              "b": "エンドレスモード：",
-              "t": "数日ごとに難しくなり、お触れと町からの贈り物も"
-            },
-            {
-              "b": "本日の勤務：",
-              "t": "みんな同じ一回の勤務。記録も残ります"
-            },
-            {
-              "b": "ラッシュアワー：",
-              "t": "持ち時間は2分。正しい判断のたびに秒が増えます"
-            },
-            {
-              "b": "新しい手口：",
-              "t": "偽の訂正票と、別の町のランタン"
-            },
-            {
-              "b": "門の新顔：",
-              "t": "なぞなぞ、スリ、偽の硬貨など"
-            },
-            {
-              "b": "町では：",
-              "t": "手漕ぎボート、増えた家具、自宅の2階、そして祭りごとの音楽"
-            },
-            {
-              "b": "あなたの見た目：",
-              "t": "男性か女性か、肌の色、理髪店、そして新しい服96着"
-            }
-          ],
-          "notes2_nl": [
-            {
-              "b": "Nieuw spel:",
-              "t": "kies hoe moeilijk het is, tot en met Genadeloos"
-            },
-            {
-              "b": "Eindeloze modus:",
-              "t": "om de paar dagen moeilijker, met bevelen en geschenken van het stadje"
-            },
-            {
-              "b": "Dienst van de dag:",
-              "t": "één dienst, voor iedereen dezelfde, met een record"
-            },
-            {
-              "b": "Spitsuur:",
-              "t": "twee minuten op de klok, en elke juiste beslissing geeft seconden erbij"
-            },
-            {
-              "b": "Nieuwe trucs:",
-              "t": "vervalste correctiebewijzen, en lantaarns uit de verkeerde stad"
-            },
-            {
-              "b": "Nieuw aan de poort:",
-              "t": "raadsels, een zakkenroller, valse munten en meer"
-            },
-            {
-              "b": "In de stad:",
-              "t": "een roeiboot, meer meubels, een bovenverdieping voor je huis en muziek bij elk feest"
-            },
-            {
-              "b": "Hoe je eruitziet:",
-              "t": "man of vrouw, je huidskleur, een kapper en 96 nieuwe kledingstukken"
-            }
-          ],
-          "notes2_tr": [
-            {
-              "b": "Yeni oyun:",
-              "t": "ne kadar zor olacağını seç, Acımasız'a kadar"
-            },
-            {
-              "b": "Sonsuz mod:",
-              "t": "birkaç günde bir daha zor, fermanlar ve kasabanın hediyeleriyle"
-            },
-            {
-              "b": "Günün vardiyası:",
-              "t": "herkes için aynı olan tek bir vardiya, rekoruyla"
-            },
-            {
-              "b": "Yoğun saat:",
-              "t": "saatte iki dakika var, her doğru karar saniye ekler"
-            },
-            {
-              "b": "Yeni hileler:",
-              "t": "sahte düzeltme fişleri ve yanlış kasabadan fenerler"
-            },
-            {
-              "b": "Kapıda yeni:",
-              "t": "bilmeceler, bir yankesici, sahte paralar ve dahası"
-            },
-            {
-              "b": "Kasabada:",
-              "t": "bir kayık, daha çok mobilya, evine bir üst kat ve her bayrama özel müzik"
-            },
-            {
-              "b": "Görünüşün:",
-              "t": "erkek ya da kadın, ten rengin, bir kuaför ve 96 yeni giysi"
-            }
-          ],
-          "notes2_az": [
-            {
-              "b": "Yeni oyun:",
-              "t": "nə qədər çətin olacağını seçin, Amansıza qədər"
-            },
-            {
-              "b": "Sonsuz rejim:",
-              "t": "bir neçə gündən bir daha çətin, fərmanlar və şəhərin hədiyyələri ilə"
-            },
-            {
-              "b": "Günün növbəsi:",
-              "t": "hamı üçün eyni olan bir növbə, rekordu ilə"
-            },
-            {
-              "b": "Sıx saat:",
-              "t": "saatda iki dəqiqə var, hər düzgün qərar saniyələr əlavə edir"
-            },
-            {
-              "b": "Yeni hiylələr:",
-              "t": "saxta düzəliş vərəqələri və başqa şəhərin fənərləri"
-            },
-            {
-              "b": "Darvazada yeni:",
-              "t": "tapmacalar, bir cibgir, saxta sikkələr və daha çoxu"
-            },
-            {
-              "b": "Şəhərdə:",
-              "t": "avarlı qayıq, daha çox mebel, evinizə ikinci mərtəbə və hər bayrama öz musiqisi"
-            },
-            {
-              "b": "Görünüşünüz:",
-              "t": "kişi və ya qadın, dərinizin rəngi, bərbər və 96 yeni geyim"
             }
           ]
         },
@@ -1928,19 +2022,19 @@
       ],
       "files": {
         "windows": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.3/Wickgate-Windows.zip",
-          "sha256": "c57afaacff0a92b87626b6e9b685c4d7ce1fa1fc5210687da5e4b565bb80f9c5",
-          "size": 48471953
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.4/Wickgate-Windows.zip",
+          "sha256": "41629d89599010ad2120d6689613474194d0dfc47580634571e9450a37860fce",
+          "size": 48785709
         },
         "linux": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.3/Wickgate-Linux.zip",
-          "sha256": "9eaac645de4119aa7d4a844299b78b83258520627a5d2f9916d1bdc62b7698db",
-          "size": 51751867
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.4/Wickgate-Linux.zip",
+          "sha256": "3158819aa16cc76fdaaa1bf5faa5048a80f45ca3d362ead2eee8e30b767a0e0d",
+          "size": 52044373
         },
         "mac": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.3/Wickgate-Mac.zip",
-          "sha256": "88cf575d3b7943ab3e90031974530483ff663b60107a1f58adcec6a90076ec33",
-          "size": 79763228
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.4/Wickgate-Mac.zip",
+          "sha256": "ad5fc33d553430f4a317844d59a463ced5f44984463cf4ef838f8f4f44cdac24",
+          "size": 80055688
         }
       }
     },
